@@ -8,7 +8,7 @@ def get_system_info():
     """
     # TODO: Заполните словарь вашими реальными данными
     system_info = {
-        "student_name": "Майоров Руслан",
+        "student_name": "Майоров Руслан Алексеевич",
         "academic_group": "ИВТИИбд-12",
         "github_link": "https://github.com/Ruslan-Maiorov"
     }
